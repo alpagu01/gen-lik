@@ -1,0 +1,2 @@
+# gen-lik
+gençlik güzeldi
